@@ -9,7 +9,7 @@
 
 //bug4 fixed
 
-function add(x,y){
+function add(x:any,y:any){
     return x+y
 }
 
